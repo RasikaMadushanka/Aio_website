@@ -67,7 +67,7 @@ export default function About() {
     <div className="pt-28 md:pt-36">
       <header className="container-x grid gap-10 pb-20 md:grid-cols-12">
         <div className="md:col-span-7">
-          <p className="label mb-4 text-mute">About Rasika <span className="normal-case">{st.store_name}</span></p>
+          <p className="label mb-4 text-mute">About  <span className="normal-case">{st.store_name}</span></p>
           <h1 className="display text-[17vw] md:text-[9vw]">
             <SplitText text={'Made slowly.\nWorn loudly.'} immediate />
           </h1>
