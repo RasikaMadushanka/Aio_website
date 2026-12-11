@@ -1,0 +1,1454 @@
+{
+  "collections": [
+    {
+      "id": 1,
+      "name": "Noir Atelier",
+      "slug": "noir-atelier",
+      "tagline": "Darkness, tailored.",
+      "description": "A study in shadow. Leather, wool and heavy cotton cut close to the body and finished in tones of ink and charcoal.",
+      "image": "https://images.unsplash.com/photo-1506634572416-48cdfe530110?auto=format&fit=crop&w=1600&q=80"
+    },
+    {
+      "id": 2,
+      "name": "Urban Nomad",
+      "slug": "urban-nomad",
+      "tagline": "Built for the long way home.",
+      "description": "Utility outerwear and technical layers designed for cities that never sit still.",
+      "image": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=1600&q=80"
+    },
+    {
+      "id": 3,
+      "name": "Studio Essentials",
+      "slug": "studio-essentials",
+      "tagline": "The uniform, perfected.",
+      "description": "Heavyweight tees, fleece and denim. The pieces you reach for every single day, made to outlast trends.",
+      "image": "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1600&q=80"
+    },
+    {
+      "id": 4,
+      "name": "Evening Edit",
+      "slug": "evening-edit",
+      "tagline": "After dark, in colour.",
+      "description": "Fluid silhouettes and saturated colour for nights that deserve to be remembered.",
+      "image": "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=1600&q=80"
+    },
+    {
+      "id": 5,
+      "name": "Little Atelier",
+      "slug": "little-atelier",
+      "tagline": "Grown-up craft, made for play.",
+      "description": "Soft organic cotton, easy fastenings and room to grow. Our signature pieces, re-cut for little ones.",
+      "image": "https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&w=1200&q=80"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "collection_id": 3,
+      "name": "Essential Heavyweight Tee",
+      "slug": "essential-heavyweight-tee",
+      "category": "tshirt",
+      "gender": "unisex",
+      "price": 48,
+      "compare_price": null,
+      "rating": 4.8,
+      "reviews_count": 412,
+      "stock": 120,
+      "badge": "new",
+      "description": "Our signature 280gsm tee. Dense, structured cotton with a boxy drop-shoulder fit that holds its shape wash after wash.",
+      "materials": "100% organic cotton jersey, 280gsm. Garment dyed. Made in Portugal.",
+      "images": [
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1581655353564-df123a1eb820?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Optic White",
+          "hex": "#F2F0EB"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "#151515"
+        },
+        {
+          "name": "Sand",
+          "hex": "#C8B8A0"
+        },
+        {
+          "name": "Slate",
+          "hex": "#5B6670"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "model": "shirt",
+      "is_featured": true
+    },
+    {
+      "id": 2,
+      "collection_id": 1,
+      "name": "Monochrome Logo Tee",
+      "slug": "monochrome-logo-tee",
+      "category": "tshirt",
+      "gender": "men",
+      "price": 55,
+      "compare_price": null,
+      "rating": 4.6,
+      "reviews_count": 188,
+      "stock": 80,
+      "badge": null,
+      "description": "A tonal chest wordmark on our heavyweight jersey. Quiet branding, loud silhouette.",
+      "materials": "100% cotton, 260gsm. Puff-print logo.",
+      "images": [
+        "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1618517351616-38fb9c5210c6?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Jet Black",
+          "hex": "#151515"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1E2A44"
+        },
+        {
+          "name": "Bone",
+          "hex": "#E6E0D4"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": "shirt",
+      "is_featured": false
+    },
+    {
+      "id": 3,
+      "collection_id": 1,
+      "name": "Skeleton Hand Graphic Tee",
+      "slug": "skeleton-hand-graphic-tee",
+      "category": "tshirt",
+      "gender": "unisex",
+      "price": 62,
+      "compare_price": 80,
+      "rating": 4.7,
+      "reviews_count": 96,
+      "stock": 42,
+      "badge": "sale",
+      "description": "Hand-drawn skeletal peace sign screen printed in crackle white ink. Oversized and slightly cropped.",
+      "materials": "100% cotton, 240gsm. Water-based crackle print.",
+      "images": [
+        "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Jet Black",
+          "hex": "#151515"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3A3A3A"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": "shirt",
+      "is_featured": true
+    },
+    {
+      "id": 4,
+      "collection_id": 3,
+      "name": "Archive Graphic Tee",
+      "slug": "archive-graphic-tee",
+      "category": "tshirt",
+      "gender": "men",
+      "price": 58,
+      "compare_price": null,
+      "rating": 4.5,
+      "reviews_count": 74,
+      "stock": 64,
+      "badge": "new",
+      "description": "A bold archive print pulled from our first season, revived on a washed ecru base.",
+      "materials": "100% cotton, 220gsm. Enzyme washed.",
+      "images": [
+        "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Ecru",
+          "hex": "#E2DACB"
+        },
+        {
+          "name": "Cobalt",
+          "hex": "#2448A8"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": "shirt",
+      "is_featured": false
+    },
+    {
+      "id": 5,
+      "collection_id": 3,
+      "name": "Sky Washed Tee",
+      "slug": "sky-washed-tee",
+      "category": "tshirt",
+      "gender": "women",
+      "price": 42,
+      "compare_price": null,
+      "rating": 4.4,
+      "reviews_count": 58,
+      "stock": 90,
+      "badge": null,
+      "description": "A softer, fitted tee in a sun-faded wash. Slightly shorter body, rolled sleeve.",
+      "materials": "100% pima cotton, 180gsm.",
+      "images": [
+        "https://images.unsplash.com/photo-1564584217132-2271feaeb3c5?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Sky",
+          "hex": "#A9BCD0"
+        },
+        {
+          "name": "Scarlet",
+          "hex": "#C1272D"
+        },
+        {
+          "name": "Optic White",
+          "hex": "#F2F0EB"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "model": "shirt",
+      "is_featured": false
+    },
+    {
+      "id": 6,
+      "collection_id": 3,
+      "name": "Cloud Fleece Hoodie",
+      "slug": "cloud-fleece-hoodie",
+      "category": "hoodie",
+      "gender": "unisex",
+      "price": 120,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 530,
+      "stock": 75,
+      "badge": "new",
+      "description": "Brushed-back 450gsm fleece with a double-layer hood and hidden kangaroo pocket. Oversized through the body.",
+      "materials": "80% organic cotton, 20% recycled polyester. 450gsm brushed fleece.",
+      "images": [
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Heather Grey",
+          "hex": "#9A9A9A"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "#151515"
+        },
+        {
+          "name": "Moss",
+          "hex": "#4F5B3A"
+        },
+        {
+          "name": "Bone",
+          "hex": "#E6E0D4"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 7,
+      "collection_id": 3,
+      "name": "Studio Crew Sweatshirt",
+      "slug": "studio-crew-sweatshirt",
+      "category": "hoodie",
+      "gender": "men",
+      "price": 98,
+      "compare_price": null,
+      "rating": 4.6,
+      "reviews_count": 141,
+      "stock": 55,
+      "badge": null,
+      "description": "A clean, ribbed crewneck in loopback cotton. The layering piece that goes with everything.",
+      "materials": "100% cotton loopback, 400gsm.",
+      "images": [
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1516826957135-700dedea698c?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Optic White",
+          "hex": "#F2F0EB"
+        },
+        {
+          "name": "Blush",
+          "hex": "#E4C7C4"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 8,
+      "collection_id": 1,
+      "name": "Rider Leather Jacket",
+      "slug": "rider-leather-jacket",
+      "category": "jacket",
+      "gender": "men",
+      "price": 420,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 87,
+      "stock": 14,
+      "badge": "limited",
+      "description": "Vegetable-tanned lambskin cut into a classic asymmetric rider. Gunmetal hardware, quilted shoulders and a satin lining.",
+      "materials": "100% lambskin leather. Lining: 100% cupro.",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1520975954732-35dd22299614?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#111111"
+        },
+        {
+          "name": "Cognac",
+          "hex": "#7A4A2E"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 9,
+      "collection_id": 2,
+      "name": "Rust Bomber Jacket",
+      "slug": "rust-bomber-jacket",
+      "category": "jacket",
+      "gender": "men",
+      "price": 245,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 63,
+      "stock": 30,
+      "badge": "new",
+      "description": "A lightweight bomber in a sueded nylon with rib trims and an oversized two-way zip.",
+      "materials": "Shell: 100% recycled nylon. Rib: 98% cotton, 2% elastane.",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Rust",
+          "hex": "#B8693F"
+        },
+        {
+          "name": "Camel",
+          "hex": "#B28A5C"
+        },
+        {
+          "name": "Black",
+          "hex": "#111111"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 10,
+      "collection_id": 2,
+      "name": "Field Utility Jacket",
+      "slug": "field-utility-jacket",
+      "category": "jacket",
+      "gender": "unisex",
+      "price": 280,
+      "compare_price": null,
+      "rating": 4.8,
+      "reviews_count": 119,
+      "stock": 40,
+      "badge": null,
+      "description": "Waxed cotton field jacket with four bellow pockets, storm flap and a hidden hood in the collar.",
+      "materials": "100% waxed cotton canvas. Corduroy collar.",
+      "images": [
+        "https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Olive",
+          "hex": "#545A35"
+        },
+        {
+          "name": "Khaki",
+          "hex": "#A39572"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 11,
+      "collection_id": 2,
+      "name": "Shearling Aviator",
+      "slug": "shearling-aviator",
+      "category": "jacket",
+      "gender": "unisex",
+      "price": 560,
+      "compare_price": null,
+      "rating": 5,
+      "reviews_count": 31,
+      "stock": 8,
+      "badge": "limited",
+      "description": "Distressed leather aviator lined in natural shearling, with a wide collar that buckles closed against the wind.",
+      "materials": "Shell: sheepskin leather. Lining: natural shearling.",
+      "images": [
+        "https://images.unsplash.com/photo-1559551409-dadc959f76b8?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Espresso",
+          "hex": "#3B2A20"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 12,
+      "collection_id": 3,
+      "name": "Raw Denim Trucker",
+      "slug": "raw-denim-trucker",
+      "category": "jacket",
+      "gender": "men",
+      "price": 190,
+      "compare_price": null,
+      "rating": 4.6,
+      "reviews_count": 77,
+      "stock": 36,
+      "badge": null,
+      "description": "14oz Japanese selvedge denim with a corduroy collar. Will fade beautifully with you.",
+      "materials": "100% cotton selvedge denim, 14oz. Made in Japan.",
+      "images": [
+        "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Indigo",
+          "hex": "#26334F"
+        },
+        {
+          "name": "Light Wash",
+          "hex": "#8DA6C4"
+        }
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 13,
+      "collection_id": 1,
+      "name": "Tailored Pleat Trouser",
+      "slug": "tailored-pleat-trouser",
+      "category": "trousers",
+      "gender": "men",
+      "price": 160,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 92,
+      "stock": 48,
+      "badge": null,
+      "description": "A single-pleat wide trouser in fluid wool twill with a high rise and a clean, unbroken drape.",
+      "materials": "98% wool, 2% elastane.",
+      "images": [
+        "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#1B2233"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3A3A3A"
+        },
+        {
+          "name": "Stone",
+          "hex": "#B5AE9F"
+        }
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 14,
+      "collection_id": 2,
+      "name": "Khaki Cargo Chino",
+      "slug": "khaki-cargo-chino",
+      "category": "trousers",
+      "gender": "men",
+      "price": 110,
+      "compare_price": 130,
+      "rating": 4.5,
+      "reviews_count": 66,
+      "stock": 52,
+      "badge": "sale",
+      "description": "Relaxed tapered chino with low-profile cargo pockets and an elasticated cuff.",
+      "materials": "100% cotton twill, garment washed.",
+      "images": [
+        "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Khaki",
+          "hex": "#A39572"
+        },
+        {
+          "name": "Olive",
+          "hex": "#545A35"
+        }
+      ],
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 15,
+      "collection_id": 3,
+      "name": "Selvedge Straight Jean",
+      "slug": "selvedge-straight-jean",
+      "category": "trousers",
+      "gender": "unisex",
+      "price": 150,
+      "compare_price": null,
+      "rating": 4.8,
+      "reviews_count": 204,
+      "stock": 70,
+      "badge": null,
+      "description": "A straight-leg five pocket in rigid selvedge denim. Sits at the waist, stacks at the ankle.",
+      "materials": "100% cotton selvedge denim, 13.5oz.",
+      "images": [
+        "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1475178626620-a4d074967452?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Indigo",
+          "hex": "#26334F"
+        },
+        {
+          "name": "Vintage Blue",
+          "hex": "#6F89A8"
+        },
+        {
+          "name": "Black",
+          "hex": "#151515"
+        }
+      ],
+      "sizes": [
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 16,
+      "collection_id": 3,
+      "name": "Lounge Jogger",
+      "slug": "lounge-jogger",
+      "category": "trousers",
+      "gender": "women",
+      "price": 95,
+      "compare_price": null,
+      "rating": 4.6,
+      "reviews_count": 150,
+      "stock": 66,
+      "badge": "new",
+      "description": "Soft-touch jogger with a gathered ankle and front pleats. Lounge enough for home, sharp enough for out.",
+      "materials": "70% modal, 30% cotton.",
+      "images": [
+        "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Blush",
+          "hex": "#E4B8AE"
+        },
+        {
+          "name": "Saffron",
+          "hex": "#E3A21A"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 17,
+      "collection_id": 4,
+      "name": "Scarlet Column Gown",
+      "slug": "scarlet-column-gown",
+      "category": "dress",
+      "gender": "women",
+      "price": 380,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 48,
+      "stock": 18,
+      "badge": "new",
+      "description": "A floor-length column in liquid satin with a high leg slit and a softly draped neckline.",
+      "materials": "100% silk satin. Fully lined.",
+      "images": [
+        "https://images.unsplash.com/photo-1612336307429-8a898d10e223?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Scarlet",
+          "hex": "#B3122B"
+        },
+        {
+          "name": "Noir",
+          "hex": "#111111"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 18,
+      "collection_id": 4,
+      "name": "Violet Off-Shoulder Dress",
+      "slug": "violet-off-shoulder-dress",
+      "category": "dress",
+      "gender": "women",
+      "price": 310,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 39,
+      "stock": 22,
+      "badge": null,
+      "description": "Sculpted off-shoulder neckline in heavy crepe, falling into a fitted midi silhouette.",
+      "materials": "95% polyester crepe, 5% elastane.",
+      "images": [
+        "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Violet",
+          "hex": "#5E1F5A"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 19,
+      "collection_id": 4,
+      "name": "Garden Floral Dress",
+      "slug": "garden-floral-dress",
+      "category": "dress",
+      "gender": "women",
+      "price": 168,
+      "compare_price": 210,
+      "rating": 4.5,
+      "reviews_count": 112,
+      "stock": 34,
+      "badge": "sale",
+      "description": "Floaty bias-cut midi with a hand-painted botanical print and a tie-back waist.",
+      "materials": "100% viscose georgette.",
+      "images": [
+        "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Ivory Floral",
+          "hex": "#EFE6DA"
+        },
+        {
+          "name": "Red Dot",
+          "hex": "#A8232E"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 20,
+      "collection_id": 2,
+      "name": "Camel Wool Coat",
+      "slug": "camel-wool-coat",
+      "category": "jacket",
+      "gender": "women",
+      "price": 450,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 70,
+      "stock": 20,
+      "badge": "new",
+      "description": "Double-faced wool coat with dropped shoulders and a long, enveloping line. Unlined for an impossibly light drape.",
+      "materials": "90% virgin wool, 10% cashmere.",
+      "images": [
+        "https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Rose",
+          "hex": "#D3A7A0"
+        },
+        {
+          "name": "Powder Blue",
+          "hex": "#98AFC7"
+        },
+        {
+          "name": "Bordeaux",
+          "hex": "#6B1F2A"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 21,
+      "collection_id": 1,
+      "name": "Merino Crew Knit",
+      "slug": "merino-crew-knit",
+      "category": "knitwear",
+      "gender": "unisex",
+      "price": 175,
+      "compare_price": null,
+      "rating": 4.8,
+      "reviews_count": 95,
+      "stock": 38,
+      "badge": null,
+      "description": "Extra-fine merino knitted in a dense 12-gauge rib. Warm, breathable and soft enough to wear next to skin.",
+      "materials": "100% extra-fine merino wool. Made in Italy.",
+      "images": [
+        "https://images.unsplash.com/photo-1506634572416-48cdfe530110?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Oxblood",
+          "hex": "#7A1E36"
+        },
+        {
+          "name": "Marigold",
+          "hex": "#E08A1E"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 22,
+      "collection_id": 1,
+      "name": "Plaid Wool Overcoat",
+      "slug": "plaid-wool-overcoat",
+      "category": "jacket",
+      "gender": "women",
+      "price": 395,
+      "compare_price": null,
+      "rating": 4.6,
+      "reviews_count": 27,
+      "stock": 16,
+      "badge": null,
+      "description": "A masculine-cut overcoat in a deep tartan wool, with peak lapels and a single back vent.",
+      "materials": "80% wool, 20% polyamide.",
+      "images": [
+        "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Forest Tartan",
+          "hex": "#24382E"
+        }
+      ],
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 23,
+      "collection_id": 1,
+      "name": "Noir Evening Blazer",
+      "slug": "noir-evening-blazer",
+      "category": "jacket",
+      "gender": "men",
+      "price": 340,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 44,
+      "stock": 25,
+      "badge": "new",
+      "description": "Soft-shouldered single-breasted blazer in a matte wool barathea with grosgrain-trimmed lapels.",
+      "materials": "100% wool barathea. Half-canvassed.",
+      "images": [
+        "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1600091166971-7f9faad6c1e2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Noir",
+          "hex": "#111111"
+        },
+        {
+          "name": "Glen Check",
+          "hex": "#5A6066"
+        }
+      ],
+      "sizes": [
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 24,
+      "collection_id": 3,
+      "name": "Hand Knit Poncho",
+      "slug": "hand-knit-poncho",
+      "category": "knitwear",
+      "gender": "women",
+      "price": 140,
+      "compare_price": null,
+      "rating": 4.4,
+      "reviews_count": 33,
+      "stock": 28,
+      "badge": null,
+      "description": "Open-stitch poncho hand knitted in undyed cotton with a fringed hem.",
+      "materials": "100% undyed organic cotton. Hand knitted.",
+      "images": [
+        "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Natural",
+          "hex": "#E9DFCC"
+        }
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 25,
+      "collection_id": 5,
+      "name": "Kids Pocket Tee",
+      "slug": "kids-pocket-tee",
+      "category": "tshirt",
+      "gender": "kids",
+      "price": 24,
+      "compare_price": null,
+      "rating": 5,
+      "reviews_count": 35,
+      "stock": 40,
+      "badge": "new",
+      "description": "A soft, roomy tee with a chest pocket for treasures. Tag-free neck and reinforced seams for rough play.",
+      "materials": "100% organic cotton jersey, 180gsm.",
+      "images": [
+        "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Cherry Red",
+          "hex": "#C8102E"
+        },
+        {
+          "name": "Optic White",
+          "hex": "#F2F0EB"
+        },
+        {
+          "name": "Sky",
+          "hex": "#A9BCD0"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": "shirt",
+      "is_featured": true
+    },
+    {
+      "id": 26,
+      "collection_id": 5,
+      "name": "Striped Breton Tee",
+      "slug": "striped-breton-tee",
+      "category": "tshirt",
+      "gender": "kids",
+      "price": 26,
+      "compare_price": null,
+      "rating": 4.6,
+      "reviews_count": 61,
+      "stock": 40,
+      "badge": null,
+      "description": "The classic Breton stripe in a long-wearing cotton that softens with every wash.",
+      "materials": "100% cotton interlock.",
+      "images": [
+        "https://images.unsplash.com/photo-1602030028438-4cf153cbae9e?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Navy Stripe",
+          "hex": "#1E2A44"
+        },
+        {
+          "name": "Red Stripe",
+          "hex": "#A8232E"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": "shirt",
+      "is_featured": false
+    },
+    {
+      "id": 27,
+      "collection_id": 5,
+      "name": "Organic Baby Tee",
+      "slug": "organic-baby-tee",
+      "category": "tshirt",
+      "gender": "kids",
+      "price": 16,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 88,
+      "stock": 40,
+      "badge": null,
+      "description": "Envelope neck for easy dressing and a gentle, undyed organic cotton for sensitive skin.",
+      "materials": "100% GOTS organic cotton.",
+      "images": [
+        "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Optic White",
+          "hex": "#F2F0EB"
+        }
+      ],
+      "sizes": [
+        "0-3M",
+        "3-6M",
+        "6-12M",
+        "12-18M",
+        "18-24M"
+      ],
+      "model": "shirt",
+      "is_featured": false
+    },
+    {
+      "id": 28,
+      "collection_id": 5,
+      "name": "Teddy Fleece Onesie",
+      "slug": "teddy-fleece-onesie",
+      "category": "hoodie",
+      "gender": "kids",
+      "price": 38,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 63,
+      "stock": 40,
+      "badge": "new",
+      "description": "A cosy all-in-one in bear-ear fleece, with a two-way zip for quick changes.",
+      "materials": "100% recycled polyester sherpa fleece.",
+      "images": [
+        "https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Cocoa",
+          "hex": "#6B4F3F"
+        },
+        {
+          "name": "Oat",
+          "hex": "#D9CBB4"
+        }
+      ],
+      "sizes": [
+        "0-3M",
+        "3-6M",
+        "6-12M",
+        "12-18M",
+        "18-24M"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 29,
+      "collection_id": 5,
+      "name": "Kids Track Jacket",
+      "slug": "kids-track-jacket",
+      "category": "jacket",
+      "gender": "kids",
+      "price": 45,
+      "compare_price": null,
+      "rating": 4.8,
+      "reviews_count": 54,
+      "stock": 40,
+      "badge": null,
+      "description": "A retro track jacket with contrast panels, stand collar and an easy-grip zip puller.",
+      "materials": "100% recycled polyester tricot.",
+      "images": [
+        "https://images.unsplash.com/photo-1596870230751-ebdfce98ec42?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1607453998774-d533f65dac99?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Teal",
+          "hex": "#127C71"
+        },
+        {
+          "name": "Navy",
+          "hex": "#1E2A44"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 30,
+      "collection_id": 5,
+      "name": "Mini Denim Jacket",
+      "slug": "mini-denim-jacket",
+      "category": "jacket",
+      "gender": "kids",
+      "price": 48,
+      "compare_price": 58,
+      "rating": 4.7,
+      "reviews_count": 89,
+      "stock": 40,
+      "badge": "sale",
+      "description": "Our trucker jacket in miniature — soft-washed denim with snap buttons small hands can manage.",
+      "materials": "100% cotton denim, 10oz.",
+      "images": [
+        "https://images.unsplash.com/photo-1519457431-44ccd64a579b?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1514090458221-65bb69cf63e6?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Light Wash",
+          "hex": "#8DA6C4"
+        },
+        {
+          "name": "Indigo",
+          "hex": "#26334F"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 31,
+      "collection_id": 5,
+      "name": "Polka Dot Smock Dress",
+      "slug": "polka-dot-smock-dress",
+      "category": "dress",
+      "gender": "kids",
+      "price": 36,
+      "compare_price": null,
+      "rating": 4.9,
+      "reviews_count": 128,
+      "stock": 40,
+      "badge": "new",
+      "description": "A twirl-ready smock dress with a hand-smocked yoke and hidden side pockets.",
+      "materials": "100% cotton poplin. Fully lined.",
+      "images": [
+        "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=1200&q=80",
+        "https://images.unsplash.com/photo-1476234251651-f353703a034d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Ivory Dot",
+          "hex": "#EFE6DA"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": null,
+      "is_featured": true
+    },
+    {
+      "id": 32,
+      "collection_id": 5,
+      "name": "Denim Dungarees",
+      "slug": "denim-dungarees",
+      "category": "trousers",
+      "gender": "kids",
+      "price": 40,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 35,
+      "stock": 40,
+      "badge": null,
+      "description": "Adjustable-strap dungarees with a deep bib pocket and roll-up hems that grow with them.",
+      "materials": "98% cotton, 2% elastane denim.",
+      "images": [
+        "https://images.unsplash.com/photo-1555009393-f20bdb245c4d?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Mid Wash",
+          "hex": "#5C7799"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 33,
+      "collection_id": 5,
+      "name": "Little Gent Cardigan",
+      "slug": "little-gent-cardigan",
+      "category": "knitwear",
+      "gender": "kids",
+      "price": 42,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 94,
+      "stock": 40,
+      "badge": null,
+      "description": "A fine-gauge cardigan with contrast tipping, for birthdays, weddings and Sunday best.",
+      "materials": "100% cotton, 14-gauge knit.",
+      "images": [
+        "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Navy",
+          "hex": "#1E2A44"
+        },
+        {
+          "name": "Oat",
+          "hex": "#D9CBB4"
+        }
+      ],
+      "sizes": [
+        "2Y",
+        "4Y",
+        "6Y",
+        "8Y",
+        "10Y",
+        "12Y"
+      ],
+      "model": null,
+      "is_featured": false
+    },
+    {
+      "id": 34,
+      "collection_id": 5,
+      "name": "Cosy Knit Romper",
+      "slug": "cosy-knit-romper",
+      "category": "knitwear",
+      "gender": "kids",
+      "price": 34,
+      "compare_price": null,
+      "rating": 4.7,
+      "reviews_count": 48,
+      "stock": 40,
+      "badge": null,
+      "description": "A snuggly knitted romper with wooden buttons and soft ribbed cuffs.",
+      "materials": "100% organic cotton knit.",
+      "images": [
+        "https://images.unsplash.com/photo-1617331140180-e8262094733a?auto=format&fit=crop&w=1200&q=80"
+      ],
+      "colors": [
+        {
+          "name": "Heather Grey",
+          "hex": "#9A9A9A"
+        }
+      ],
+      "sizes": [
+        "0-3M",
+        "3-6M",
+        "6-12M",
+        "12-18M",
+        "18-24M"
+      ],
+      "model": null,
+      "is_featured": false
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "T-Shirts",
+      "slug": "tshirt",
+      "sections": [
+        "men",
+        "women",
+        "kids"
+      ],
+      "image": null,
+      "sort_order": 0,
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "name": "Hoodies & Sweats",
+      "slug": "hoodie",
+      "sections": [
+        "men",
+        "women",
+        "kids"
+      ],
+      "image": null,
+      "sort_order": 1,
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "name": "Jackets & Coats",
+      "slug": "jacket",
+      "sections": [
+        "men",
+        "women",
+        "kids"
+      ],
+      "image": null,
+      "sort_order": 2,
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "name": "Trousers",
+      "slug": "trousers",
+      "sections": [
+        "men",
+        "women",
+        "kids"
+      ],
+      "image": null,
+      "sort_order": 3,
+      "is_active": true
+    },
+    {
+      "id": 5,
+      "name": "Dresses",
+      "slug": "dress",
+      "sections": [
+        "women",
+        "kids"
+      ],
+      "image": null,
+      "sort_order": 4,
+      "is_active": true
+    },
+    {
+      "id": 6,
+      "name": "Knitwear",
+      "slug": "knitwear",
+      "sections": [
+        "men",
+        "women",
+        "kids"
+      ],
+      "image": null,
+      "sort_order": 5,
+      "is_active": true
+    }
+  ]
+}
