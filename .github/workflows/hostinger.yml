@@ -1,0 +1,69 @@
+name: Build website for Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hostinger-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+
+      - name: Check production files
+        shell: bash
+        run: |
+          test -f dist/index.html
+          test -f dist/.htaccess
+          test -f dist/favicon.svg
+          test -f dist/apple-touch-icon.png
+          if grep -q '/src/main.tsx' dist/index.html; then
+            echo 'Production HTML still references TypeScript source.' >&2
+            exit 1
+          fi
+
+      # Publish only built files; preserve history for Hostinger's git pull.
+      - name: Update hostinger branch
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git --hostname github.com
+          site="$RUNNER_TEMP/hostinger-site"
+          git init "$site"
+          cd "$site"
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          existing=$(git ls-remote --heads origin refs/heads/hostinger)
+          if [ -n "$existing" ]; then
+            git fetch --depth=1 origin hostinger
+            git checkout -b hostinger FETCH_HEAD
+          else
+            git checkout --orphan hostinger
+          fi
+          rsync -a --delete --exclude='.git' "$GITHUB_WORKSPACE/dist/" "$site/"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if git diff --cached --quiet; then
+            echo 'Built website is already up to date.'
+            exit 0
+          fi
+          git commit -m "Build website from ${GITHUB_SHA}"
+          git push origin HEAD:hostinger
